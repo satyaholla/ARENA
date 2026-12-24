@@ -2,3 +2,6 @@
 .env
 .venv/
 .ipynb_checkpoints/
+
+# Downloaded ARENA dependencies and generated exercise outputs
+/.cache/
